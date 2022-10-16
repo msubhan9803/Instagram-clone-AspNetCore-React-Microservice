@@ -426,7 +426,6 @@ $RECYCLE.BIN/
 ##
 ## Visual Studio Code
 ##
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -434,3 +433,4 @@ $RECYCLE.BIN/
 
 
 package-lock.json
+config.bat
