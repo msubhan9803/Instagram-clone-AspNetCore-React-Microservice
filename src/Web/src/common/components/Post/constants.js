@@ -1,0 +1,2 @@
+export const postFileUrl = `${process.env.REACT_APP_BACKEND_URL}/post-api/v1/userposts/file/`;
+export const postFileThumbnailUrl = `${process.env.REACT_APP_BACKEND_URL}/post-api/v1/userposts/filethumb/`;
